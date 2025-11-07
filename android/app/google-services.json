@@ -1,0 +1,105 @@
+{
+  "project_info": {
+    "project_number": "726722756656",
+    "project_id": "fir-expense-app-49389",
+    "storage_bucket": "fir-expense-app-49389.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:726722756656:android:922cf9ed78f01c14286df5",
+        "android_client_info": {
+          "package_name": "com.example.firebase_auth_exc1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBGaJl6IZyi2TYBVWC2_DAnol0Ajw0pTHk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:726722756656:android:617823ce971d3363286df5",
+        "android_client_info": {
+          "package_name": "com.example.login_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBGaJl6IZyi2TYBVWC2_DAnol0Ajw0pTHk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:726722756656:android:72b3d7570d7cf996286df5",
+        "android_client_info": {
+          "package_name": "com.example.login_app2"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBGaJl6IZyi2TYBVWC2_DAnol0Ajw0pTHk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:726722756656:android:443bf56c71194446286df5",
+        "android_client_info": {
+          "package_name": "com.example.pizza_app_demo"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBGaJl6IZyi2TYBVWC2_DAnol0Ajw0pTHk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:726722756656:android:5858cd97a8a18546286df5",
+        "android_client_info": {
+          "package_name": "com.example.postblocapp2"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBGaJl6IZyi2TYBVWC2_DAnol0Ajw0pTHk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
